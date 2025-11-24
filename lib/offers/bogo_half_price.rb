@@ -1,4 +1,5 @@
 # frozen_string_literal: true
+
 require_relative 'offer'
 
 # Buy one get one half-price offer for a given product code.
